@@ -9,9 +9,9 @@ export type Game = {
   appStoreUrl?: string;
   googlePlayUrl?: string;
   supportEmail: string;
-  theme: "purr" | "bbq";
+  theme: "purr" | "bbq" | "forest";
   artwork: { icon: string; hero: string; screenshots: string[] };
-  privacy: { usesAds: boolean; usesAnalytics: boolean; usesCrashReporting: boolean };
+  privacy: { usesAds: boolean; adProvider?: string; usesAnalytics: boolean; usesCrashReporting: boolean };
 };
 
 export const games: Game[] = [
@@ -64,20 +64,25 @@ export const games: Game[] = [
   },
   {
     slug: "fluffy-forest",
-    name: "Fluffy:Forest",
-    tagline: "A cozy forest adventure awaits.",
-    shortDescription: "Step into the gentle, fluffy world of Fluffy:Forest.",
-    description: "Discover Fluffy:Forest, a cozy new game from LaunchPlay.",
-    genres: ["Casual", "Adventure"],
-    theme: "purr",
+    name: "Fluffy Forest",
+    tagline: "A fluffy puzzle adventure under the stars.",
+    shortDescription: "Place colorful forest friends and puzzle pieces to clear each level.",
+    description: "Join a bunch of fluffy forest friends for a colorful block puzzle adventure. Fit the pieces, find a place for every creature, and make it through each timed level.",
+    genres: ["Puzzle", "Casual"],
+    theme: "forest",
     supportEmail: "crispy@launchplay.ai",
     artwork: {
       icon: "/games/fluffy-forest/icon.webp",
       hero: "/games/fluffy-forest/hero.webp",
-      screenshots: [1, 2, 3, 4, 5].map((n) => `/games/fluffy-forest/shot-${n}.webp`),
+      screenshots: [1, 2, 3, 4, 5, 6].map((n) => `/games/fluffy-forest/shot-${n}.webp`),
     },
-    features: [],
-    privacy: { usesAds: false, usesAnalytics: false, usesCrashReporting: false },
+    features: [
+      { title: "Fit the pieces", description: "Place colorful blocks on the board and work out where each one belongs." },
+      { title: "Meet the forest friends", description: "Bright, fluffy creatures bring a little personality to every puzzle." },
+      { title: "Beat the clock", description: "Keep an eye on the timer as you plan your way through each level." },
+      { title: "Unlock more levels", description: "Clear puzzles and keep exploring the glowing forest at night." },
+    ],
+    privacy: { usesAds: true, adProvider: "Google AdMob", usesAnalytics: false, usesCrashReporting: false },
   },
 ];
 

@@ -13,7 +13,7 @@ export default function Home() {
           <h1>Bright worlds.<br/><span>Bold play.</span></h1>
           <p>We make colorful mobile games with instant charm, satisfying play, and just enough magic to keep you coming back.</p>
           <div className="button-row"><Link className="button" href="/games">Discover our games <span>↗</span></Link><Link className="button button-secondary" href="/about">Meet the studio</Link></div>
-          <div className="hero-proof"><b>2</b><span>Original games<br/>live worldwide</span><i /></div>
+          <div className="hero-proof"><b>3</b><span>Original games<br/>to explore</span><i /></div>
         </div>
         <div className="hero-showcase" aria-label="LaunchPlay game collection">
           <div className="showcase-card showcase-purr"><GameArtwork game={games[0]} priority /><div><GameArtwork game={games[0]} variant="icon" /><span><b>{games[0].name}</b><small>Logic, with catitude.</small></span></div></div>
@@ -26,7 +26,7 @@ export default function Home() {
 
     <section className="section games-home" id="games">
       <div className="container">
-        <div className="section-heading"><span className="eyebrow">Now playing</span><h2>Two worlds.<br/>One playful spirit.</h2><p>From clever cats to a sizzling restaurant rush, every LaunchPlay game is made to feel instantly inviting.</p></div>
+        <div className="section-heading"><span className="eyebrow">Now playing</span><h2>Three worlds.<br/>One playful spirit.</h2><p>From clever cats and a sizzling restaurant to fluffy forest puzzles, every LaunchPlay game is made to feel instantly inviting.</p></div>
         <div className="game-grid">{games.map((game, index) => <GameCard key={game.slug} game={game} index={index}/>)}</div>
       </div>
     </section>

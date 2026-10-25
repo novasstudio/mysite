@@ -38,7 +38,7 @@ export default function Privacy() {
       </nav>
       <h2 id="scope">1. Scope</h2>
       <p>
-        This policy applies to the LaunchPlay website and to LaunchPlay games that link to it, including Purrdoku and BBQ Rush. A game-specific notice may provide additional details and will control if it conflicts with this general policy. This policy does not cover third-party services that we do not control, such as app stores, advertising networks, or websites reached through external links.
+        This policy applies to the LaunchPlay website and to LaunchPlay games that link to it, including Purrdoku, BBQ Rush, and Fluffy Forest. A game-specific notice may provide additional details and will control if it conflicts with this general policy. This policy does not cover third-party services that we do not control, such as app stores, advertising networks, or websites reached through external links.
       </p>
       <h2 id="collection">2. Information we collect</h2>
       <p>What we collect depends on the Service and the features you use. A category listed below may not apply to every game.</p>
