@@ -3,10 +3,10 @@ import { notFound } from "next/navigation";
 import { games, getGame } from "@/data/games";
 import { LegalLayout } from "@/components/LegalLayout";
 export const dynamicParams = false;
-export function generateStaticParams() { return games.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return games.filter(game => typeof game.privacy !== "string").map(({ slug }) => ({ slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const { slug } = await params; const game = getGame(slug); return game ? { title: `${game.name} Privacy Policy`, description: `Privacy policy for ${game.name} by LaunchPlay.`, alternates: { canonical: `/games/${game.slug}/privacy/` }, openGraph: { title: `${game.name} Privacy Policy | LaunchPlay`, description: `Privacy policy for ${game.name} by LaunchPlay.`, url: `/games/${game.slug}/privacy/` } } : {}; }
 export default async function GamePrivacy({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params; const game = getGame(slug); if (!game) notFound();
+  const { slug } = await params; const game = getGame(slug); if (!game || typeof game.privacy === "string") notFound();
   return <LegalLayout label="GAME PRIVACY" title={`Privacy Policy for ${game.name}`} updated="October 25, 2026">
     <p>This Privacy Policy explains how LaunchPlay may collect, use, and protect information when you play {game.name} (the “Game”). By using the Game, you acknowledge the practices described below.</p>
     <h2>Information We Collect</h2><p>The Game may process limited technical information needed to operate, improve, and protect the experience. This may include device type, operating system, app version, language, approximate region, game events, and diagnostic information. We do not ask you to create an account for this Game.</p>

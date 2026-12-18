@@ -9,12 +9,36 @@ export type Game = {
   appStoreUrl?: string;
   googlePlayUrl?: string;
   supportEmail: string;
-  theme: "purr" | "bbq" | "forest";
-  artwork: { icon: string; hero: string; screenshots: string[] };
-  privacy: { usesAds: boolean; adProvider?: string; usesAnalytics: boolean; usesCrashReporting: boolean };
+  theme: "purr" | "bbq" | "forest" | "rush";
+  artwork: { icon: string; hero: string; banner?: string; upgrades?: string; screenshots: string[] };
+  privacy: string | { usesAds: boolean; adProvider?: string; usesAnalytics: boolean; usesCrashReporting: boolean };
 };
 
 export const games: Game[] = [
+  {
+    slug: "toy-car-rush",
+    name: "Toy Car Rush",
+    tagline: "Tiny wheels. Big air.",
+    shortDescription: "Launch a corgi in a toy car and see how far a rocket boost can take you.",
+    description: "Pull back the slingshot and send your corgi flying over the garden. Follow the coins, time your rocket boost, and see if you can beat your best distance.",
+    genres: ["Arcade", "Casual"],
+    theme: "rush",
+    supportEmail: "crispy@launchplay.ai",
+    artwork: {
+      icon: "/games/toy-car-rush/icon.webp",
+      hero: "/games/toy-car-rush/hero.webp",
+      banner: "/games/toy-car-rush/banner.webp",
+      upgrades: "/games/toy-car-rush/upgrades.webp",
+      screenshots: [1, 2, 3, 4].map(n => `/games/toy-car-rush/shot-${n}.webp`),
+    },
+    features: [
+      { title: "Pull back", description: "Stretch the slingshot and let go to send your toy car down the track." },
+      { title: "Hit the boost", description: "Fire the rocket in midair to reach the next trail of coins." },
+      { title: "Tune your ride", description: "Spend coins on a stronger slingshot, a better car, or more rocket power." },
+      { title: "Explore tiny worlds", description: "Unlock new tracks, from a sunflower garden to a snowy mountain road." },
+    ],
+    privacy: "/toy-car-rush/privacy/",
+  },
   {
     slug: "purrdoku",
     name: "Purrdoku",
