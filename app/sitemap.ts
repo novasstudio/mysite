@@ -9,5 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/games/${game.slug}/privacy/`, lastModified: new Date("2026-10-13"), changeFrequency: "yearly" as const, priority: .4 },
     { url: `${base}/games/${game.slug}/support/`, lastModified: new Date("2026-10-13"), changeFrequency: "monthly" as const, priority: .5 },
   ]);
-  return [...routes, ...gameRoutes, { url: `${base}/jellybreath/privacy/`, lastModified: new Date("2026-12-04"), changeFrequency: "yearly", priority: .4 }];
+  return [...routes, ...gameRoutes,
+    { url: `${base}/jellybreath/privacy/`, lastModified: new Date("2026-12-04"), changeFrequency: "yearly", priority: .4 },
+    { url: `${base}/toy-car-rush/privacy/`, lastModified: new Date("2026-12-18"), changeFrequency: "yearly", priority: .4 },
+  ];
 }
