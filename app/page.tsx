@@ -30,7 +30,7 @@ export default function Home() {
 
     <section className="section games-home" id="games">
       <div className="container">
-        <div className="section-heading"><span className="eyebrow">Now playing</span><h2>Four worlds.<br/>One playful spirit.</h2><p>Launch a toy car, solve a cat puzzle, run a BBQ joint, or make room for fluffy forest friends.</p></div>
+        <div className="section-heading"><span className="eyebrow">Now playing</span><h2>Five worlds.<br/>One playful spirit.</h2><p>Devour crystal planets, launch a toy car, solve a cat puzzle, run a BBQ joint, or make room for fluffy forest friends.</p></div>
         <div className="game-grid">{games.map((game, index) => <GameCard key={game.slug} game={game} index={index}/>)}</div>
       </div>
     </section>

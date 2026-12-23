@@ -9,12 +9,34 @@ export type Game = {
   appStoreUrl?: string;
   googlePlayUrl?: string;
   supportEmail: string;
-  theme: "purr" | "bbq" | "forest" | "rush";
+  theme: "purr" | "bbq" | "forest" | "rush" | "neon";
   artwork: { icon: string; hero: string; banner?: string; upgrades?: string; screenshots: string[] };
   privacy: string | { usesAds: boolean; adProvider?: string; usesAnalytics: boolean; usesCrashReporting: boolean };
 };
 
 export const games: Game[] = [
+  {
+    slug: "neon-hive-planet-devourer",
+    name: "Neon Hive: Planet Devourer",
+    tagline: "Hatch. Evolve. Devour galaxies.",
+    shortDescription: "Command a cyber-alien swarm, evolve your embryo, and devour entire galaxies!",
+    description: "Hatch a bioluminescent alien embryo and unleash a cyber-ant swarm on crystal planets. Mine through hexagonal worlds, equip alien gear, and evolve through nine forms as you conquer endless galaxies in this sci-fi idle adventure.",
+    genres: ["Idle", "Simulation", "Sci-Fi"],
+    theme: "neon",
+    supportEmail: "crispy@launchplay.ai",
+    artwork: {
+      icon: "/games/neon-hive-planet-devourer/hero.webp",
+      hero: "/games/neon-hive-planet-devourer/hero.webp",
+      screenshots: [1, 2, 3, 4].map(n => `/games/neon-hive-planet-devourer/shot-${n}.webp`),
+    },
+    features: [
+      { title: "Devour crystal planets", description: "Unlock ten cyber-alien ant units, from workers and drillers to acid, thunder, storm, and scythe ants." },
+      { title: "Unleash the swarm", description: "Charge neural energy for Acid Bomb, Tentacle Lash, and Arc Storm. Cast skills yourself or let them trigger automatically." },
+      { title: "Evolve your embryo", description: "Equip and fuse Claws, Cores, and Tendons, evolve through nine alien forms, and earn permanent prestige upgrades." },
+      { title: "Keep mining offline", description: "Return to collect offline earnings, complete daily missions, and progress through the Galaxy Pass." },
+    ],
+    privacy: "/neon-hive/privacy/",
+  },
   {
     slug: "toy-car-rush",
     name: "Toy Car Rush",

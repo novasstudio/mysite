@@ -103,13 +103,16 @@ button,a{outline-offset:4px}
 .visual-sticker{position:absolute;right:-18px;bottom:-32px;display:grid;place-items:center;width:112px;height:112px;border-radius:50%;background:var(--lime);color:var(--ink);text-align:center;font:700 9px/1.2 var(--display);letter-spacing:.11em;transform:rotate(8deg)}.visual-sticker b{font-size:20px;letter-spacing:-.03em}
 .theme-rush .game-hero{background:linear-gradient(125deg,#10284e,#07699e)}
 .theme-rush .game-links{background:#104e80}
+.theme-neon .game-hero{background:linear-gradient(125deg,#06131f,#124854)}
+.theme-neon .game-links{background:#124854}
+.theme-neon .game-art-icon img{object-position:20% center}
 .theme-rush .game-hero-visual>.game-art{aspect-ratio:16/9}
 .theme-rush .about-game-head{align-items:center;gap:24px}
 .theme-rush .about-game-head img{width:100%;height:auto;border-radius:24px}
 .theme-rush #gameplay{scroll-margin-top:80px}
 @media(min-width:721px){
-  .theme-rush .shot-grid{width:100%;grid-template-columns:repeat(4,1fr)}
-  .theme-rush .shot-grid .game-art{width:100%;height:auto;aspect-ratio:9/16}
+  .theme-rush .shot-grid,.theme-neon .shot-grid{width:100%;grid-template-columns:repeat(4,1fr)}
+  .theme-rush .shot-grid .game-art,.theme-neon .shot-grid .game-art{width:100%;height:auto;aspect-ratio:9/16}
 }
 .screenshot-section{background:#11101a;color:#fff;overflow:hidden}.screenshot-section .section-heading .eyebrow{color:var(--lime)}
 .shot-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;width:max-content}.shot-grid .game-art{width:260px;aspect-ratio:941/1672;border-radius:24px;box-shadow:0 20px 55px rgba(0,0,0,.3)}

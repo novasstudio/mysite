@@ -12,5 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [...routes, ...gameRoutes,
     { url: `${base}/jellybreath/privacy/`, lastModified: new Date("2026-12-04"), changeFrequency: "yearly", priority: .4 },
     { url: `${base}/toy-car-rush/privacy/`, lastModified: new Date("2026-12-18"), changeFrequency: "yearly", priority: .4 },
+    { url: `${base}/neon-hive/privacy/`, lastModified: new Date("2026-12-23"), changeFrequency: "yearly", priority: .4 },
   ];
 }
